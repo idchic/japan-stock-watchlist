@@ -1,50 +1,31 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>일본주식 관심종목</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--line:#29364a;--muted:#aab6c8;--text:#f4f7fb;--accent:#82b7ff}
-    *{box-sizing:border-box}
-    body{margin:0;background:linear-gradient(160deg,#111d31 0%,var(--bg) 48%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
-    main{width:min(760px,100%);margin:0 auto;padding:28px 18px 44px}
-    header{margin:8px 0 24px}
-    h1{font-size:27px;margin:0 0 8px;letter-spacing:-.6px}
-    .sub{color:var(--muted);font-size:14px;line-height:1.55;margin:0}
-    .notice{border:1px solid #3a4c66;background:#17263a;border-radius:14px;padding:13px 15px;color:#d5e4f7;font-size:13px;line-height:1.55;margin:18px 0 20px}
-    .list{display:grid;gap:13px}
-    .stock{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px 16px;box-shadow:0 8px 24px #0002}
-    .info{min-width:0}.code{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.6px;margin-bottom:5px}.name{font-size:17px;font-weight:700;line-height:1.35}.desc{font-size:12px;color:var(--muted);margin-top:5px}
-    a.go{flex:none;text-decoration:none;background:#e8f1ff;color:#10223c;font-weight:700;font-size:13px;padding:12px 14px;border-radius:11px;white-space:nowrap}
-    a.go:active{transform:scale(.98)}
-    footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:22px}
-    @media(max-width:420px){main{padding:24px 14px 36px}.stock{padding:15px 13px}.name{font-size:15px}a.go{font-size:12px;padding:11px 10px}}
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <h1>🇯🇵 일본주식 관심종목</h1>
-      <p class="sub">관심 ETF를 빠르게 확인하고 Yahoo!ファイナンス에서 상세 시세를 확인하세요.</p>
-    </header>
-    <div class="notice">아래 버튼을 누르면 Yahoo!ファイナンス 일본 사이트의 해당 종목 페이지로 이동합니다. 가격·등락률은 Yahoo 페이지에서 확인할 수 있으며, 이 화면 자체에는 시세를 직접 불러오지 않습니다.</div>
-    <section class="list" aria-label="관심종목">
-      <article class="stock">
-        <div class="info"><div class="code">1306.T · ETF</div><div class="name">NEXT FUNDS TOPIX 연동형 상장투신</div><div class="desc">TOPIX 추종 · 노무라</div></div>
-        <a class="go" href="https://finance.yahoo.co.jp/quote/1306.T" target="_blank" rel="noopener">Yahoo 시세 보기 ↗</a>
-      </article>
-      <article class="stock">
-        <div class="info"><div class="code">1475.T · ETF</div><div class="name">iShares Core TOPIX ETF</div><div class="desc">TOPIX 추종 · 블랙록</div></div>
-        <a class="go" href="https://finance.yahoo.co.jp/quote/1475.T" target="_blank" rel="noopener">Yahoo 시세 보기 ↗</a>
-      </article>
-      <article class="stock">
-        <div class="info"><div class="code">1629.T · ETF</div><div class="name">NEXT FUNDS 상사·도매 ETF</div><div class="desc">TOPIX-17 상사·도매 업종</div></div>
-        <a class="go" href="https://finance.yahoo.co.jp/quote/1629.T" target="_blank" rel="noopener">Yahoo 시세 보기 ↗</a>
-      </article>
-    </section>
-    <footer>시세 정보와 업데이트 시점은 Yahoo!ファイナンス에서 확인하세요. 투자 판단 전에는 증권사 거래 화면의 가격도 함께 확인하는 것을 권장합니다.</footer>
-  </main>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101827">
+<title>일본주식 관심종목</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--line:#29364a;--muted:#aab6c8;--text:#f4f7fb;--accent:#82b7ff}*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#111d31,var(--bg) 48%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}main{width:min(760px,100%);margin:auto;padding:26px 16px 44px}header{margin:8px 0 20px}h1{font-size:26px;margin:0 0 8px;letter-spacing:-.6px}.sub{color:var(--muted);font-size:14px;line-height:1.55;margin:0}.notice{border:1px solid #3a4c66;background:#17263a;border-radius:14px;padding:13px 15px;color:#d5e4f7;font-size:13px;line-height:1.55;margin:18px 0}.addbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin:18px 0}.addbox h2{font-size:16px;margin:0 0 12px}.fields{display:grid;grid-template-columns:1fr 1.4fr;gap:9px}.fields input{min-width:0;width:100%;background:#0d1727;border:1px solid #40506a;border-radius:10px;color:var(--text);padding:12px;font-size:15px}.fields input::placeholder{color:#8290a5}.addrow{display:flex;gap:9px;margin-top:10px}.addrow button{border:0;border-radius:10px;background:#82b7ff;color:#10223c;font-weight:800;padding:12px 16px;font-size:14px}.hint{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}.list{display:grid;gap:12px}.stock{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:0 8px 24px #0002}.info{min-width:0}.code{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.5px;margin-bottom:5px}.name{font-size:16px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}.desc{font-size:12px;color:var(--muted);margin-top:5px}.actions{display:flex;align-items:center;gap:7px;flex:none}a.go{display:inline-block;text-decoration:none;background:#e8f1ff;color:#10223c;font-weight:700;font-size:13px;padding:11px 12px;border-radius:10px;white-space:nowrap}.del{background:transparent;border:1px solid #59677b;color:#cbd5e1;border-radius:9px;padding:9px 10px;font-size:12px}footer{color:var(--muted);font-size:12px;line-height:1.6;margin-top:20px}.empty{color:var(--muted);text-align:center;padding:24px 8px;border:1px dashed #40506a;border-radius:14px}@media(max-width:430px){main{padding:22px 13px 34px}.fields{grid-template-columns:1fr}.stock{padding:13px 11px}.name{font-size:14px}a.go{font-size:12px;padding:10px 9px}.del{padding:8px}.actions{gap:5px}}
+</style></head>
+<body><main>
+<header><h1>🇯🇵 일본주식 관심종목</h1><p class="sub">관심 종목을 추가·삭제하고 Yahoo!ファイナンス에서 상세 시세를 확인하세요.</p></header>
+<div class="notice">종목을 누르면 Yahoo!ファイナンス의 해당 페이지가 열립니다. 이 웹앱은 시세를 직접 수집하지 않으며, 가격과 등락률은 Yahoo 페이지에서 확인할 수 있습니다.</div>
+<section class="addbox"><h2>＋ 관심종목 추가</h2><div class="fields"><input id="code" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="종목 코드 (예: 7203)"><input id="name" autocomplete="off" maxlength="40" placeholder="종목명 (선택, 예: 도요타)" ></div><div class="addrow"><button id="add">종목 추가</button></div><p class="hint">일본 주식 코드를 입력하세요. 예: 7203, 8306, 6758. 종목명은 선택 입력이며 비워두면 코드로 표시됩니다.</p></section>
+<section id="list" class="list" aria-label="관심종목"></section>
+<footer>추가·삭제한 목록은 현재 기기의 브라우저에 저장됩니다. 다른 기기와 자동 동기화되지는 않습니다. 시세와 업데이트 시점은 Yahoo!ファイナンス에서 확인하고, 실제 주문 전에는 증권사 거래 화면의 가격도 확인하세요.</footer>
+</main>
+<script>
+const KEY='jp-stock-watchlist-v3';
+const defaults=[
+ {code:'1306',name:'NEXT FUNDS TOPIX 연동형 상장투신',desc:'TOPIX 추종 · 노무라'},
+ {code:'1475',name:'iShares Core TOPIX ETF',desc:'TOPIX 추종 · 블랙록'},
+ {code:'1629',name:'NEXT FUNDS 상사·도매 ETF',desc:'TOPIX-17 상사·도매 업종'}
+];
+let stocks;
+try{const saved=JSON.parse(localStorage.getItem(KEY));stocks=Array.isArray(saved)?saved:defaults.slice()}catch(e){stocks=defaults.slice()}
+const list=document.getElementById('list'),codeInput=document.getElementById('code'),nameInput=document.getElementById('name');
+function save(){try{localStorage.setItem(KEY,JSON.stringify(stocks))}catch(e){alert('기기에 저장하지 못했습니다. 브라우저 저장공간 설정을 확인해 주세요.')}}
+function render(){list.innerHTML='';if(!stocks.length){list.innerHTML='<div class="empty">등록된 관심종목이 없습니다.</div>';return}
+ stocks.forEach((s,i)=>{const card=document.createElement('article');card.className='stock';const info=document.createElement('div');info.className='info';const c=document.createElement('div');c.className='code';c.textContent=s.code+'.T · TSE';const n=document.createElement('div');n.className='name';n.textContent=s.name||('종목 '+s.code);const d=document.createElement('div');d.className='desc';d.textContent=s.desc||'Yahoo!ファイナンス에서 시세 확인';info.append(c,n,d);const actions=document.createElement('div');actions.className='actions';const a=document.createElement('a');a.className='go';a.href='https://finance.yahoo.co.jp/quote/'+encodeURIComponent(s.code)+'.T';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Yahoo 시세 ↗';const del=document.createElement('button');del.className='del';del.type='button';del.textContent='삭제';del.setAttribute('aria-label',(s.name||s.code)+' 삭제');del.addEventListener('click',()=>{if(confirm((s.name||s.code)+' 종목을 삭제할까요?')){stocks.splice(i,1);save();render()}});actions.append(a,del);card.append(info,actions);list.append(card)})}
+function addStock(){const code=codeInput.value.trim().replace(/\.T$/i,'');const name=nameInput.value.trim();if(!/^\d{4,5}$/.test(code)){alert('일본 주식 종목 코드 4~5자리를 입력해 주세요.');codeInput.focus();return}if(stocks.some(s=>s.code===code)){alert('이미 등록된 종목입니다.');return}stocks.push({code,name:name||('종목 '+code),desc:'Yahoo!ファイナンス에서 시세 확인'});save();render();codeInput.value='';nameInput.value='';codeInput.focus()}
+document.getElementById('add').addEventListener('click',addStock);codeInput.addEventListener('keydown',e=>{if(e.key==='Enter')addStock()});nameInput.addEventListener('keydown',e=>{if(e.key==='Enter')addStock()});render();
+</script></body></html>
